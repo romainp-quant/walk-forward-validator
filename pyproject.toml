@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "walk-forward-validator"
+version = "0.1.0"
+description = "Python template for time-series cross-validation. Anchored and rolling walk-forward splits."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Romain P." }]
+keywords = ["walk-forward", "cross-validation", "time-series", "backtesting", "quantitative-finance"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+    "Topic :: Scientific/Engineering",
+]
+dependencies = [
+    "numpy>=1.20",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+example = ["pandas>=1.3"]
+
+[project.urls]
+Repository = "https://github.com/romainp-quant/walk-forward-validator"
+
+[tool.setuptools.packages.find]
+include = ["walk_forward*"]
